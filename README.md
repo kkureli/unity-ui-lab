@@ -17,18 +17,3 @@ Practice mobile-style UI flow in Unity:
 - **Space**: +1 score (fake gameplay so HUD updates)
 - **Resume / Restart / Main Menu** from pause
 
-## What you learn
-
-| Concept | Where |
-|---|---|
-| Screen / panel flow | `ScreenFlowController` |
-| Canvas + Buttons | `UiLabBootstrap` |
-| Pause with `timeScale` | Pause overlay |
-| Event wiring | `Button.onClick.AddListener` |
-
-React analogy: panels ≈ routes/screens; `Show(screen)` ≈ setting current route.
-
-## Notes
-
-- Beginner learning project for portfolio / CV while learning Unity
-- No commercial game content — UI/UX engineering practice
